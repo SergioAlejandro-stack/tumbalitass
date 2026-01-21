@@ -1,0 +1,1765 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: black;
+  background-color: white;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  gap: 0.5rem;
+  border-bottom: solid 1px #aaa;
+  background-color: #eee;
+}
+
+nav a {
+  display: inline-block;
+  min-width: 9rem;
+  padding: 0.5rem;
+  border-radius: 0.2rem;
+  border: solid 1px #aaa;
+  text-align: center;
+  text-decoration: none;
+  color: #555;
+}
+
+nav a[aria-current='page'] {
+  color: #000;
+  background-color: #d4d4d4;
+}
+
+main {
+  padding: 1rem;
+}
+
+h1 {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: radial-gradient(circle, #1a0000, #000);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: 4rem;
+  color: #ff2e2e;
+  letter-spacing: 3px;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background: #ff2e2e;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MENÚ Y COMBOS */
+.menu, .combos {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu h2, .combos h2 {
+  font-family: 'Anton', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #111;
+  padding: 30px 20px;
+  border-radius: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.order-btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #25D366;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* INFO */
+.info {
+  padding: 60px 20px;
+  background: #0a0a0a;
+  text-align: center;
+}
+
+.info h2 {
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 26px;
+}.sabores {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  line-height: 1.4;
+}/* 🔥 EFECTO FUEGO EN TÍTULO */
+.hero h1 {
+  animation: fireGlow 2s infinite alternate;
+}
+
+@keyframes fireGlow {
+  0% {
+    text-shadow: 0 0 10px #ff2e2e, 0 0 20px #ff6600;
+  }
+  100% {
+    text-shadow: 0 0 20px #ff6600, 0 0 40px #ff0000;
+  }
+}
+
+/* 🔥 BOTONES CON PULSO */
+.btn, .order-btn {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* 🔥 TARJETAS CON EFECTO */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 80, 0, 0.4);
+}/* 📸 GALERÍA */
+.gallery {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.gallery h2 {
+  font-family: 'Anton', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(255, 100, 0, 0.6);
+}
+/* --- ESTILOS DEL CARRUSEL --- */
+.gallery {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #1a1a1a; /* Fondo oscuro para que resalten las fotos */
+}
+
+.carousel-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.carousel-slide {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide img {
+  width: 100%;
+  flex-shrink: 0;
+  height: 400px; /* Ajusta la altura a tu gusto */
+  object-fit: cover; /* Evita que la imagen se deforme */
+}
+
+/* Botones */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 69, 0, 0.8); /* Naranja intenso */
+  color: white;
+  border: none;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 50%;
+  margin: 0 10px;
+  transition: background 0.3s;
+}
+
+.prev:hover, .next:hover {
+  background-color: #ff0000;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+@media (max-width: 600px) {
+  .carousel-slide img { height: 250px; }
+}
+
+/* RESET Y GENERAL */
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+body { font-family: 'Montserrat', sans-serif; background-color: #000; color: white; }
+
+/* NAVBAR ELEGANTE */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px); /* Efecto cristalina */
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 69, 0, 0.3);
+}
+
+.nav-logo {
+  font-family: 'Anton', sans-serif;
+  color: #ff4500;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.nav-links a:hover { color: #ff4500; }
+
+/* HERO FULL WIDTH CON CARRUSEL */
+.hero-container {
+  position: relative;
+  width: 100vw;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  width: 300vw;
+  height: 100%;
+  transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide { width: 100vw; height: 100%; }
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4); /* Oscurece la imagen para leer bien */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-overlay h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(3rem, 12vw, 6rem);
+  color: #ff4500;
+  margin-bottom: 10px;
+}
+
+.btn-hero {
+  margin-top: 20px;
+  padding: 15px 30px;
+  background: #ff4500;
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(255, 69, 0, 0.4);
+}
+
+/* ESPACIADO PARA LAS SECCIONES */
+section { padding: 80px 20px; text-align: center; }
+
+/* Ajustes para la sección Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh; /* Ajusta según necesites */
+  color: white;
+  text-align: center;
+}
+
+/* Contenedor de las imágenes de fondo */
+.hero-bg-carousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Detrás del contenido */
+}
+
+.bg-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out; /* Efecto de desvanecido */
+}
+
+.bg-slide.active {
+  opacity: 1;
+}
+
+/* Capa oscura para que el texto resalte más */
+.hero-bg-carousel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Oscurece el fondo */
+}
+
+/* El contenido (letras) sobre el carrusel */
+.hero-content {
+  position: relative;
+  z-index: 2; /* Por encima de las imágenes */
+  padding: 20px;
+}
+
+/* BARRA DE NAVEGACIÓN ELEGANTE */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000; /* Siempre por encima de todo */
+  background: rgba(0, 0, 0, 0.8); /* Negro transparente */
+  backdrop-filter: blur(10px); /* Efecto de desenfoque elegante */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.5rem;
+  color: #ff4d00; /* Color naranja/fuego */
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4d00; /* Cambia a naranja al pasar el mouse */
+}
+
+/* Ajuste para que el contenido no se tape por la barra fija */
+body {
+  padding-top: 60px;
+  scroll-behavior: smooth; /* Hace que el movimiento sea suave al hacer clic */
+}
+
+.location-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  align-items: center;
+}
+
+.map-frame {
+  flex: 1;
+  min-width: 300px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border-radius: 15px;
+}
+
+.location-details {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.location-details h3 {
+  color: #ff4d00;
+  margin-bottom: 15px;
+}
+
+.location-details p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+  .location-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .location-details {
+    text-align: center;
+  }
+}
+.info-details {
+  padding: 60px 20px;
+  background-color: #000; /* Fondo negro profundo */
+  text-align: center;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto 0;
+}
+
+.info-card {
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: #ff4d00;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 77, 0, 0.1);
+}
+
+.info-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.info-card h3 {
+  color: #ff4d00;
+  margin-bottom: 10px;
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 1px;
+}
+
+.info-card p {
+  color: #ccc;
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+/* Estilo base de las tarjetas de información */
+.info-card {
+  background: #111; /* Fondo oscuro */
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #333; /* Borde sutil inicial */
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Animación fluida */
+  cursor: default;
+}
+
+/* EFECTO AL PASAR EL CURSOR (HOVER) */
+.info-card:hover {
+  transform: translateY(-10px); /* Se eleva un poco más */
+  border-color: #ff4d00; /* El borde cambia al naranja de Tumbalitas */
+  
+  /* EL BRILLO: Usamos múltiples capas de sombra para el efecto neón */
+  box-shadow: 0 0 20px rgba(255, 77, 0, 0.4), 
+              0 0 40px rgba(255, 77, 0, 0.2);
+}
+
+/* Animación extra para el icono al pasar el cursor */
+.info-card:hover .icon {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
+
+.info-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.info-card h3 {
+  color: #ff4d00;
+  font-family: 'Anton', sans-serif;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.info-card p {
+  color: #ccc;
+  line-height: 1.4;
+}
+.gauge-container {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+  background: #111;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  box-shadow: 0 0 20px rgba(255, 77, 0, 0.2);
+}
+
+.gauge-bg {
+  fill: none;
+  stroke: #333;
+  stroke-width: 15;
+  stroke-linecap: round;
+}
+
+.gauge-progress {
+  fill: none;
+  stroke: url(#gradient); /* Podrías agregar un gradiente luego */
+  stroke: #ff4d00;
+  stroke-width: 15;
+  stroke-linecap: round;
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 251.2; /* Controla cuánto se llena */
+  transition: stroke-dashoffset 2s ease-in-out;
+}
+
+.needle {
+  stroke: #fff;
+  stroke-width: 4;
+  stroke-linecap: round;
+  transform-origin: 100px 100px;
+  transform: rotate(-90deg); /* Inicio */
+  transition: transform 2s cubic-bezier(0.17, 0.67, 0.83, 1.5);
+}
+
+.needle-center {
+  fill: #fff;
+}
+
+.gauge-label h2 {
+  color: #ff4d00;
+  font-family: 'Anton', sans-serif;
+  margin-top: 10px;
+  text-shadow: 0 0 10px rgba(255, 77, 0, 0.5);
+}
+/* Configuración de la Tarjeta 3D */
+.card-container {
+  background-color: transparent;
+  width: 100%;
+  height: 400px; /* Ajusta según el tamaño de tu menú */
+  perspective: 1000px; /* Efecto de profundidad */
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  border-radius: 15px;
+}
+
+/* El giro ocurre aquí */
+.card-container:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* Oculta la cara que queda atrás */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #ff4d00;
+}
+
+.card-front {
+  background-color: #111;
+  color: white;
+}
+
+.card-back {
+  background-color: #1a1a1a;
+  color: white;
+  transform: rotateY(180deg); /* La cara trasera inicia volteada */
+}
+
+/* Estilos del Picómetro dentro de la tarjeta */
+.gauge-bg { fill: none; stroke: #333; stroke-width: 12; stroke-linecap: round; }
+.gauge-progress { 
+  fill: none; stroke: #ff4d00; stroke-width: 12; stroke-linecap: round; 
+  stroke-dasharray: 251.2; stroke-dashoffset: 251.2; 
+  transition: stroke-dashoffset 1.5s 0.3s; /* Delay para que ocurra después del giro */
+}
+
+.needle { 
+  stroke: #fff; stroke-width: 3; stroke-linecap: round;
+  transform-origin: 100px 100px;
+  transform: rotate(-90deg);
+  transition: transform 1.5s 0.3s;
+}
+
+/* Animación cuando pasas el cursor */
+.card-container:hover .p-alitas { stroke-dashoffset: 50; }
+.card-container:hover .n-alitas { transform: rotate(60deg); }
+
+.info-hint {
+  font-size: 0.7rem;
+  color: #ff4d00;
+  margin-top: 15px;
+  font-style: italic;
+}
+/* --- CONFIGURACIÓN DE VOLTEO (FLIP) --- */
+.card-container {
+  perspective: 1000px;
+  width: 100%;
+  height: 420px; /* Ajusta según tu diseño */
+  margin-bottom: 20px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.card-container:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #333;
+}
+
+.card-front {
+  background: #111;
+  color: white;
+}
+
+.card-back {
+  background: #050505;
+  transform: rotateY(180deg);
+  overflow: hidden;
+}
+
+/* --- TUS ESTILOS DEL PICÓMETRO --- */
+.gauge-container {
+  width: 90%; /* Ajustado para caber en la tarjeta */
+  text-align: center;
+}
+
+.gauge-bg {
+  fill: none;
+  stroke: #333;
+  stroke-width: 15;
+  stroke-linecap: round;
+}
+
+.gauge-progress {
+  fill: none;
+  stroke: #ff4d00;
+  stroke-width: 15;
+  stroke-linecap: round;
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 251.2; 
+  transition: stroke-dashoffset 1.5s ease-out;
+  transition-delay: 0.4s; /* Espera a que la tarjeta gire */
+}
+
+.needle {
+  stroke: #fff;
+  stroke-width: 4;
+  stroke-linecap: round;
+  transform-origin: 100px 100px;
+  transform: rotate(-90deg);
+  transition: transform 1.5s cubic-bezier(0.17, 0.67, 0.83, 1.5);
+  transition-delay: 0.4s;
+}
+
+.needle-center { fill: #fff; }
+
+/* --- ANIMACIONES AL VOLTEAR --- */
+.card-container:hover .gauge-progress {
+  stroke-dashoffset: 40; /* Nivel de llenado (0 a 251) */
+}
+
+.card-container:hover .needle {
+  transform: rotate(70deg); /* Ángulo de la aguja */
+}
+
+.gauge-label h2 {
+  color: #ff4d00;
+  font-family: 'Anton', sans-serif;
+  font-size: 1.5rem;
+  margin-top: 10px;
+  text-shadow: 0 0 10px rgba(255, 77, 0, 0.5);
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #ff4d00;
+  margin-top: 20px;
+  opacity: 0.7;
+}
+/* --- ANIMACIÓN PARA BONELESS (Nivel Alto) --- */
+.card-container:hover .p-boneless {
+  stroke-dashoffset: 60; /* Llena casi todo el arco */
+  stroke: #ff6600;
+}
+.card-container:hover .n-boneless {
+  transform: rotate(50deg); /* Aguja hacia la derecha */
+}
+
+/* --- ANIMACIÓN PARA PAPAS GAJO (Nivel Bajo) --- */
+.card-container:hover .p-papas {
+  stroke-dashoffset: 200; /* Llena solo un poco */
+  stroke: #ffcc00;
+}
+.card-container:hover .n-papas {
+  transform: rotate(-60deg); /* Aguja hacia la izquierda */
+}
+
+/* Ajustes adicionales para que las tarjetas se vean bien en el grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.card-back .order-btn {
+  margin-top: 15px;
+  background: #ff4d00;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* Color base del progreso para Alitas (Rojo Intenso) */
+.p-alitas {
+  stroke: #ff0000 !important; /* Rojo puro */
+  filter: drop-shadow(0 0 8px #ff0000); /* Brillo rojo */
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 251.2;
+  transition: stroke-dashoffset 1.2s ease-out 0.4s;
+}
+
+/* Aguja para Alitas */
+.n-alitas {
+  stroke: #ffffff;
+  transform: rotate(-90deg); /* Posición inicial (izquierda) */
+  transition: transform 1.2s cubic-bezier(0.17, 0.67, 0.6, 1.5) 0.4s;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.card-container:hover .p-alitas {
+  stroke-dashoffset: 0; /* Llena el 100% del arco */
+}
+
+.card-container:hover .n-alitas {
+  transform: rotate(85deg); /* Llega casi al final del arco a la derecha */
+}
+
+/* Estilo del texto "Extremo" */
+.fuego {
+  color: #ff0000 !important;
+  text-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+  animation: shake 0.5s infinite; /* Efecto de vibración por lo picoso */
+}
+
+/* Animación de vibración para el texto de advertencia */
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  20% { transform: translate(-1px, -2px) rotate(-1deg); }
+  40% { transform: translate(-3px, 0px) rotate(1deg); }
+  60% { transform: translate(3px, 2px) rotate(0deg); }
+  80% { transform: translate(1px, -1px) rotate(1deg); }
+  100% { transform: translate(-1px, 2px) rotate(-1deg); }
+}
+/* --- BOTÓN WHATSAPP VERDE --- */
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-top: 15px;
+  display: inline-block;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  font-size: 0.8rem;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe57;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(37, 211, 102, 0.5);
+}
+
+/* --- ANIMACIÓN ESPECÍFICA ALITAS (ROJO) --- */
+.p-alitas {
+  stroke: #ff0000 !important; /* Rojo Intenso */
+  filter: drop-shadow(0 0 5px #ff0000);
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 251.2;
+  transition: stroke-dashoffset 1.2s ease-out 0.4s;
+}
+
+.n-alitas {
+  stroke: #fff;
+  transform: rotate(-90deg);
+  transition: transform 1.2s cubic-bezier(0.17, 0.67, 0.6, 1.5) 0.4s;
+}
+
+/* Activación al girar la tarjeta */
+.card-container:hover .p-alitas { stroke-dashoffset: 0; }
+.card-container:hover .n-alitas { transform: rotate(85deg); }
+
+.fuego {
+  color: #ff0000 !important;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+/* Ajustamos el contenedor de la cara trasera */
+.card-back {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centra el contenido */
+  align-items: center;
+  padding: 15px;
+  position: relative;
+}
+
+/* Subimos el picómetro un poco para dejar espacio */
+.gauge-container {
+  width: 90%;
+  margin-top: -20px; /* Sube todo el medidor */
+}
+
+/* Ajuste del botón verde para que no esté tan abajo */
+.btn-whatsapp {
+  background-color: #25d366;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 20px;
+  border-radius: 50px;
+  margin-top: 10px; /* Espacio respecto al texto del nivel */
+  display: inline-block;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  font-size: 0.85rem;
+  z-index: 10;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe57;
+  transform: scale(1.05);
+}
+
+
+.btn-whatsapp {
+  position: absolute;
+  bottom: 40px; 
+}
+.gallery-section {
+  padding: 80px 20px;
+  background-color: #0a0a0a;
+  text-align: center;
+}
+
+.gallery-header h2 {
+  font-family: 'Anton', sans-serif;
+  color: #ff4d00;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.gallery-header p {
+  color: #888;
+  margin-bottom: 40px;
+}
+
+/* La cuadrícula mágica */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #222;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* Capa de texto elegante */
+.gallery-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 77, 0, 0.7); /* Naranja semi-transparente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.gallery-overlay span {
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  transform: translateY(20px);
+  transition: transform 0.4s ease;
+}
+
+/* Efectos al pasar el cursor */
+.gallery-item:hover img {
+  transform: scale(1.1);
+  filter: blur(2px);
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-item:hover .gallery-overlay span {
+  transform: translateY(0);
+}
+
+/* Ajuste para móviles */
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+  .gallery-item {
+    height: 180px;
+  }
+}
+/* Estilos Base (Escritorio) */
+.navbar {
+    background-color: #1a1a1a;
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Esconder botón de menú en escritorio */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white;
+}
+
+/* --- MODO MÓVIL (Celulares) --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex; /* Mostrar botón de hamburguesa */
+    }
+
+    .nav-links {
+        display: none; /* Escondemos el menú por defecto */
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #1a1a1a;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    /* Clase que activaremos con JS */
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+}
+/* --- ESTILOS DEL PICÓMETRO --- */
+.salsas-section {
+    padding: 60px 20px;
+    background: #0a0a0a;
+    text-align: center;
+}
+
+.salsas-header h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    color: #ffcc00;
+    margin-bottom: 10px;
+}
+
+.salsas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.salsa-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: transform 0.3s;
+}
+
+.salsa-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff6600;
+}
+
+.salsa-info h3 {
+    margin: 15px 0 5px;
+    color: #fff;
+}
+
+.emoji { font-size: 2rem; }
+
+.nivel-texto {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #bbb;
+}
+
+/* El Picómetro (Barra) */
+.picometro {
+    background: #333;
+    height: 12px;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.picometro-bar {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+
+/* Colores por nivel */
+.level-1 { width: 20%; background: #4CAF50; } /* Verde */
+.level-2 { width: 40%; background: #CDDC39; } /* Lima */
+.level-3 { width: 60%; background: #FFC107; } /* Amarillo */
+.level-4 { width: 85%; background: #FF5722; } /* Naranja */
+.level-5 { width: 100%; background: #D32F2F; box-shadow: 0 0 10px #ff0000; } /* Rojo Brillante */
+/* Ajustes para el picómetro */
+.level-1 { width: 15%; background: #4CAF50; }
+.level-2 { width: 30%; background: #CDDC39; }
+.level-3 { width: 55%; background: #FFC107; }
+.level-4 { width: 80%; background: #FF5722; }
+.level-5 { 
+    width: 100%; 
+    background: linear-gradient(90deg, #ff5722, #d32f2f); 
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+
+/* Para que las tarjetas se acomoden mejor en filas de 3 */
+@media (min-width: 900px) {
+    .salsas-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+/* Estilo especial para Salsas Extremas */
+.card-extrema {
+    background: linear-gradient(145deg, #1a0000, #330000) !important; /* Fondo rojizo oscuro */
+    border: 2px solid #ff0000 !important; /* Borde rojo brillante */
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.4); /* Resplandor rojo */
+    position: relative;
+    overflow: hidden;
+}
+
+.card-extrema h3 {
+    color: #ff4444 !important; /* Texto del título en rojo */
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+
+.card-extrema .nivel-texto {
+    color: #ff0000 !important;
+    animation: flicker 1.5s infinite; /* Texto que parpadea */
+}
+
+/* Animación de parpadeo para el texto de peligro */
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Efecto hover extra para las extremas */
+.card-extrema:hover {
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+    transform: scale(1.05) translateY(-10px);
+}
+/* Estado inicial: Barras vacías */
+.picometro-bar {
+    height: 100%;
+    border-radius: 10px;
+    width: 0%; /* Empezamos en cero */
+    transition: width 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Efecto rebote suave */
+}
+
+/* Cuando pasas el mouse por la TARJETA, la BARRA se llena */
+
+/* Nivel 1 - Novato/Bajo (15%) */
+.salsa-card:hover .level-1 { 
+    width: 15%; 
+    background: #4CAF50; 
+}
+
+/* Nivel 2 - Bajo-Medio (30%) */
+.salsa-card:hover .level-2 { 
+    width: 30%; 
+    background: #CDDC39; 
+}
+
+/* Nivel 3 - Medio (55%) */
+.salsa-card:hover .level-3 { 
+    width: 55%; 
+    background: #FFC107; 
+}
+
+/* Nivel 4 - Alto (80%) */
+.salsa-card:hover .level-4 { 
+    width: 80%; 
+    background: #FF5722; 
+}
+
+/* Nivel 5 - EXTREMO (100%) */
+.salsa-card:hover .level-5 { 
+    width: 100%; 
+    background: linear-gradient(90deg, #ff5722, #d32f2f); 
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+/* En celulares, que las barras ya estén llenas o se activen al toque */
+@media (max-width: 768px) {
+    /* Opción: que siempre estén llenas en móvil */
+    .level-1 { width: 15%; background: #4CAF50; }
+    .level-2 { width: 30%; background: #CDDC39; }
+    .level-3 { width: 55%; background: #FFC107; }
+    .level-4 { width: 80%; background: #FF5722; }
+    .level-5 { width: 100%; background: #d32f2f; }
+}
+/* Estilo específico para la parte de atrás de los combos */
+.combo-back {
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Capa oscura sobre la imagen para que el botón se vea bien */
+.combo-back::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Sombra sobre la foto */
+    border-radius: 15px;
+    z-index: -1;
+}
+
+.combo-back .order-btn {
+    background-color: #ff6600;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.combo-back .order-btn:hover {
+    background-color: #ffcc00;
+    transform: scale(1.1);
+}
+
+/* Asegúrate de que card-container tenga un tamaño adecuado */
+.card-container {
+    perspective: 1000px;
+    height: 250px; /* Ajusta según prefieras */
+    margin-bottom: 20px;
+}
+/* PARTE TRASERA DE LA TARJETA (Ajuste de distribución) */
+.card-back {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Empuja el contenido a los extremos */
+    align-items: center;
+    padding: 20px 15px; /* Más espacio interno */
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #1a1a1a; /* Color de fondo sólido */
+}
+
+/* QUITAR MARCOS AL PICÓMETRO */
+.gauge-container {
+    width: 100%;
+    max-width: 160px; /* Un poco más pequeño para dejar aire */
+    margin: 0 auto;
+    background: none !important; /* Quita fondos */
+    border: none !important;     /* Quita bordes */
+    box-shadow: none !important; /* Quita sombras de marco */
+    overflow: visible;
+}
+
+.gauge {
+    background: transparent !important;
+    border: none !important;
+    overflow: visible;
+}
+
+/* AJUSTE DEL BOTÓN DE WHATSAPP */
+.btn-whatsapp {
+    width: 90%;
+    margin-top: auto; /* Empuja el botón hacia abajo */
+    padding: 10px 0;
+    background-color: #25d366;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+    background-color: #1ebe57;
+}
+
+/* RECORTE DE LA AGUJA (Para que no se vea cortada la punta) */
+.needle {
+    stroke-linecap: round; /* Hace la punta de la aguja redondeada */
+}
+/* PARTE TRASERA DE LA TARJETA */
+.card-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #1a1a1a;
+    position: relative; /* Para control total de los hijos */
+}
+
+/* PICÓMETRO: Tamaño fijo e independiente */
+.gauge-container {
+    width: 140px;  /* Ancho fijo */
+    height: 100px; /* Altura fija para que no dependa del botón */
+    margin: 10px 0 0 0;
+    flex-shrink: 0; /* EVITA que se haga pequeño si falta espacio */
+    background: transparent !important;
+    border: none !important;
+}
+
+/* ETIQUETA DE NIVEL */
+.gauge-label {
+    margin-top: 5px;
+    flex-grow: 0;
+}
+
+.gauge-label h2 {
+    font-size: 0.9rem;
+    color: #fff;
+    font-family: 'Anton', sans-serif;
+}
+
+/* BOTÓN DE ORDENAR: Pequeño y bien abajo */
+.btn-whatsapp {
+    /* Tamaño independiente */
+    width: 110px !important; /* Más pequeño */
+    padding: 8px 0 !important;
+    font-size: 0.75rem !important;
+    
+    /* Posicionamiento */
+    margin-top: auto !important; /* Empuja el botón al fondo separándolo de todo */
+    margin-bottom: 5px;
+    
+    /* Estilo */
+    background-color: #25d366;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+}
+/* PARTE TRASERA DE LA TARJETA */
+.card-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px; /* Reducimos padding para dar más espacio al gráfico */
+    height: 100%;
+    box-sizing: border-box;
+    background-color: #1a1a1a;
+    border-radius: 15px;
+}
+
+/* PICÓMETRO: Ahora más grande y prioritario */
+.gauge-container {
+    width: 190px;   /* Aumentamos de 140px a 190px */
+    height: 130px;  /* Altura proporcional */
+    margin-top: 5px;
+    flex-shrink: 0; /* Prohibido que se encoja */
+    background: transparent !important;
+    border: none !important;
+    overflow: visible; /* Para que la aguja luzca completa */
+}
+
+.gauge {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+/* ETIQUETA DE NIVEL (Pegada al picómetro) */
+.gauge-label {
+    margin-top: -15px; /* Subimos el texto para que quede dentro del arco del picómetro */
+    z-index: 2;
+}
+
+.gauge-label h2 {
+    font-size: 1rem;
+    color: #ffcc00; /* Color llamativo para el nivel */
+    font-family: 'Anton', sans-serif;
+    margin: 0;
+}
+
+/* BOTÓN DE ORDENAR: Pequeño al fondo */
+.btn-whatsapp {
+    width: 100px !important; 
+    padding: 6px 0 !important;
+    font-size: 0.7rem !important;
+    margin-top: auto !important; /* Empuja al botón hasta abajo */
+    margin-bottom: 10px;
+    background-color: #25d366;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    text-align: center;
+}
+/* Configuración de perspectiva para la sección de salsas */
+.salsas-container {
+    perspective: 1000px;
+}
+
+.salsa-card {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+/* Efecto de giro cuando se activa la clase .flipped */
+.salsa-card.flipped {
+    transform: rotateY(180deg);
+}
+
+/* Evitamos que el texto se vea al revés después de girar (opcional)
+   Si quieres que muestren algo diferente atrás, dímelo, 
+   por ahora esto hará que la tarjeta gire con estilo. */
+.salsa-card.flipped > * {
+    backface-visibility: hidden;
+}
+
+/* Mejora para móviles: quitar el resaltado azul al tocar */
+.salsa-card {
+    -webkit-tap-highlight-color: transparent;
+}
+/* En celulares, la barra se llena cuando la tarjeta tiene la clase .flipped */
+@media (max-width: 768px) {
+    .salsa-card.flipped .level-1 { width: 15%; background: #4CAF50; }
+    .salsa-card.flipped .level-2 { width: 30%; background: #CDDC39; }
+    .salsa-card.flipped .level-3 { width: 55%; background: #FFC107; }
+    .salsa-card.flipped .level-4 { width: 80%; background: #FF5722; }
+    .salsa-card.flipped .level-5 { width: 100%; background: #d32f2f; }
+}
+/* Permite el giro por hover (PC) y por clase (Móvil/Clic) */
+.card-container:hover .card-inner,
+.card-container.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* IMPORTANTE: Evita que al dar clic en el botón de "ORDENAR" la tarjeta se voltee y no abra el link */
+.order-btn {
+    position: relative;
+    z-index: 10;
+}
+
+/* Estilo para la mano en el cursor */
+.card-container {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.combo-back {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotateY(180deg); /* Esto es vital para que la imagen no se vea al revés */
+    backface-visibility: hidden;
+}
+/* Ajuste del contenedor del logo */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Tamaño del logo */
+.logo-img {
+    height: 50px; /* Ajusta esta altura según prefieras */
+    width: auto;  /* Mantiene la proporción */
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el mouse sobre el logo */
+.logo-img:hover {
+    transform: scale(1.1);
+}
+
+/* Ajuste para móviles (opcional) */
+@media (max-width: 768px) {
+    .logo-img {
+        height: 40px; /* Un poco más pequeño en celular */
+    }
+}
+/* Quitar bordes y marcos de cualquier imagen en el sitio */
+img {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Específicamente para el logo en la barra de navegación */
+.logo-img {
+    background: transparent !important; /* Quita fondos si los hay */
+    border-style: none !important;      /* Asegura que no haya línea de borde */
+    display: block;
+}
+
+/* Si el marco está en el contenedor de la galería o combos */
+.gallery-item img, .card-back img {
+    border: 0 !important;
+    outline: 0 !important;
+}
+/* Resetear el contenedor del logo para que no parezca un botón */
+nav .logo {
+    background: transparent !important; /* Quita el fondo blanco */
+    border: none !important;           /* Quita cualquier borde */
+    box-shadow: none !important;       /* Quita sombras */
+    padding: 0 !important;             /* Quita espacios internos */
+    display: flex;
+    align-items: center;
+    outline: none !important;
+}
+
+/* Asegurar que la imagen del logo sea limpia */
+.logo-img {
+    height: 55px; /* Ajusta el tamaño a tu gusto */
+    width: auto;
+    display: block;
+    background: transparent !important;
+}
+
+/* Quitar cualquier efecto de hover que le ponga fondo blanco */
+nav .logo:hover {
+    background: transparent !important;
+    transform: scale(1.05); /* Solo un pequeño pulso al pasar el mouse */
+}
+/* --- SECCIÓN SALSAS (ESTILO FIJO) --- */
+.salsa-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s;
+    overflow: hidden;
+    user-select: none; /* Evita seleccionar texto al hacer clic rápido */
+}
+
+.salsa-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6600;
+}
+
+/* Estado inicial de la barra: VACÍA */
+.picometro-bar {
+    height: 100%;
+    width: 0%; /* Empieza en 0 */
+    border-radius: 10px;
+    transition: width 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* --- ANIMACIÓN AL HACER CLIC (Clase .active) --- */
+/* Definimos cuánto se llena cada nivel cuando se activa la tarjeta */
+.salsa-card.active .level-1 { width: 15%; background: #4CAF50; }
+.salsa-card.active .level-2 { width: 30%; background: #CDDC39; }
+.salsa-card.active .level-3 { width: 55%; background: #FFC107; }
+.salsa-card.active .level-4 { width: 80%; background: #FF5722; }
+.salsa-card.active .level-5 { 
+    width: 100%; 
+    background: linear-gradient(90deg, #ff5722, #d32f2f); 
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+
+/* Mantener el diseño de las extremas pero sin giro */
+.card-extrema.active {
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+/* --- SECCIÓN SALSAS (FIJAS) --- */
+.salsa-card {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, border-color 0.3s;
+    /* IMPORTANTE: Eliminamos transform-style: preserve-3d si existía */
+    transform: none !important; 
+}
+
+/* Solo un pequeño salto hacia arriba, SIN VOLTEARSE */
+.salsa-card:hover {
+    transform: translateY(-5px) !important;
+    border-color: #ff6600;
+}
+
+/* BLOQUEO TOTAL DEL GIRO */
+.salsa-card.flipped, 
+.salsa-card:hover .card-inner {
+    transform: none !important;
+}
+
+/* Animación de la barra cuando tiene la clase .active */
+.salsa-card.active .level-1 { width: 15%; background: #4CAF50; }
+.salsa-card.active .level-2 { width: 30%; background: #CDDC39; }
+.salsa-card.active .level-3 { width: 55%; background: #FFC107; }
+.salsa-card.active .level-4 { width: 80%; background: #FF5722; }
+.salsa-card.active .level-5 { width: 100%; background: #ff0000; }

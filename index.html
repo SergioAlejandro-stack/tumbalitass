@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo">
+      <img src="img/logo2.png" alt="Logo Tumbalitas" class="logo-img" border="0">
+    </a>
+    
+    <button class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href=".hero">Inicio</a></li>
+      <li><a href="#salsas">Salsas</a></li> 
+      <li><a href=".menu">Menú</a></li>
+      <li><a href=".combos">Combos</a></li>
+      <li><a href=".info">Ubicación</a></li>
+    </ul>
+  </div>
+</nav>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tumbalitas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- BOTÓN WHATSAPP -->
+<a class="whatsapp-float"
+   href="https://wa.me/525542337173?text=Hola%20quiero%20hacer%20un%20pedido%20en%20Tumbalitas%20🍗🔥"
+   target="_blank">💬</a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-carousel">
+    <div class="bg-slide active" style="background-image: url('img/img1.jpg');"></div>
+    
+    <div class="bg-slide" style="background-image: url('img/img2.jpg');"></div>
+     <div class="bg-slide" style="background-image: url('img/logo2.png');"></div>
+    
+    <div class="bg-slide" style="background-image: url('https://www.cocinadelirante.com/sites/default/files/images/2020/06/papas-gajo-al-horno.jpg');"></div>
+  </div>
+
+  <div class="hero-content">
+    <h1>TUMBALITAS</h1>
+    <p>Alitas y boneless que tumban el hambre 🔥</p>
+    <a class="btn" href="https://wa.me/525542337173" target="_blank">PEDIR POR WHATSAPP</a>
+  </div>
+</section>
+<section class="gallery">
+  
+<!-- MENÚ -->
+<section class="menu">
+  <h2>MENÚ</h2>
+
+  <div class="menu-grid">
+
+    <div class="card-container">
+  <div class="card-inner">
+    <div class="card-front">
+      <h3>🍗 Alitas</h3>
+      <p>6 pzas – $75 | 12 pzas – $130</p>
+      <p class="sabores">
+        <strong>Sabores:</strong><br>
+        BBQ · Fresa Hot · Búfalo · Tamarindo Habanero · Tamarindo · Lemon Pepper · Pelón pero Rico · Flamin Hot · Guayaba Habanero
+      </p>
+      <span class="hint">VOLTEAR PARA NIVEL 🌶️</span>
+    </div>
+
+    <div class="card-back">
+      <div class="gauge-container">
+        <svg class="gauge" viewBox="0 0 200 120">
+          <path class="gauge-bg" d="M20,100 A80,80 0 0,1 180,100" />
+          <path class="gauge-progress p-alitas" d="M20,100 A80,80 0 0,1 180,100" />
+          <line class="needle n-alitas" x1="100" y1="100" x2="100" y2="20" />
+          <circle class="needle-center" cx="100" cy="100" r="6" />
+        </svg>
+        <div class="gauge-label">
+          <h2 class="fuego">NIVEL: EXTREMO 💀</h2>
+        </div>
+      </div>
+      <a class="btn-whatsapp" href="https://wa.me/525542337173?text=Quiero%20alitas%20🍗" target="_blank">ORDENAR</a>
+    </div>
+  </div>
+</div>
+
+<div class="card-container">
+  <div class="card-inner">
+    <div class="card-front">
+      <h3>🍖 Boneless</h3>
+      <p>250 g – $85 | 400 g – $150</p>
+      <p class="sabores">
+        <strong>Sabores:</strong><br>
+        BBQ · Fresa Hot · Búfalo · Tamarindo Habanero · Tamarindo · Lemon Pepper · Pelón pero Rico · Flamin Hot · Guayaba Habanero
+      </p>
+      <span class="hint">Ver Picante 🌶️</span>
+    </div>
+    <div class="card-back">
+      <div class="gauge-container">
+        <svg class="gauge" viewBox="0 0 200 120">
+          <path class="gauge-bg" d="M20,100 A80,80 0 0,1 180,100" />
+          <path class="gauge-progress p-boneless" d="M20,100 A80,80 0 0,1 180,100" />
+          <line class="needle n-boneless" x1="100" y1="100" x2="100" y2="20" />
+          <circle class="needle-center" cx="100" cy="100" r="6" />
+        </svg>
+        <div class="gauge-label">
+          <h2>NIVEL: ALTO 🔥</h2>
+        </div>
+      </div>
+      <a class="btn-whatsapp" href="https://wa.me/525542337173?text=Quiero%20boneless%20🍖" target="_blank">ORDENAR</a>
+    </div>
+  </div>
+</div>
+
+<div class="card-container">
+  <div class="card-inner">
+    <div class="card-front">
+      <h3>🍟 Papas Gajo</h3>
+      <p>Orden – $45</p>
+      <p>Crujientes y sazonadas</p>
+      <span class="hint">Ver Picante 🌶️</span>
+    </div>
+    <div class="card-back">
+      <div class="gauge-container">
+        <svg class="gauge" viewBox="0 0 200 120">
+          <path class="gauge-bg" d="M20,100 A80,80 0 0,1 180,100" />
+          <path class="gauge-progress p-papas" d="M20,100 A80,80 0 0,1 180,100" />
+          <line class="needle n-papas" x1="100" y1="100" x2="100" y2="20" />
+          <circle class="needle-center" cx="100" cy="100" r="6" />
+        </svg>
+        <div class="gauge-label">
+          <h2>NIVEL: BAJO ☁️</h2>
+        </div>
+      </div>
+      <a class="btn-whatsapp" href="https://wa.me/525542337173?text=Quiero%20papas%20gajo%20🍟" target="_blank">ORDENAR</a>
+    </div>
+  </div>
+</div>
+</section>
+<section id="salsas" class="salsas-section fade-in">
+  <div class="salsas-header">
+    <h2>🔥 NUESTRAS SALSAS</h2>
+    <p>Desde el toque dulce hasta el nivel que te tumba 🍗🔥</p>
+  </div>
+
+  <div class="salsas-container">
+    
+    <div class="salsa-card">
+      <span class="emoji">🍯</span>
+      <h3>BBQ</h3>
+      <p>Clásica, dulce y ahumada.</p>
+      <div class="picometro"><div class="picometro-bar level-1"></div></div>
+      <span class="nivel-texto">Novato ☁️</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🍋</span>
+      <h3>Lemon Pepper</h3>
+      <p>Cítrico con un toque de pimienta.</p>
+      <div class="picometro"><div class="picometro-bar level-1"></div></div>
+      <span class="nivel-texto">Bajo 🍋</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🟤</span>
+      <h3>Tamarindo</h3>
+      <p>Agridulce y refrescante.</p>
+      <div class="picometro"><div class="picometro-bar level-2"></div></div>
+      <span class="nivel-texto">Bajo-Medio 🥤</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🍭</span>
+      <h3>Pelón pero Rico</h3>
+      <p>Sabor a dulce de tamarindo picosito.</p>
+      <div class="picometro"><div class="picometro-bar level-3"></div></div>
+      <span class="nivel-texto">Medio 😋</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🍓</span>
+      <h3>Fresa Hot</h3>
+      <p>Exótica mezcla de fresa con picante.</p>
+      <div class="picometro"><div class="picometro-bar level-3"></div></div>
+      <span class="nivel-texto">Medio 🔥</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🌶️</span>
+      <h3>Búfalo</h3>
+      <p>El picante tradicional neoyorquino.</p>
+      <div class="picometro"><div class="picometro-bar level-4"></div></div>
+      <span class="nivel-texto">Alto 🥵</span>
+    </div>
+
+    <div class="salsa-card">
+      <span class="emoji">🔥</span>
+      <h3>Flamin Hot</h3>
+      <p>Inspirada en el picante intenso y rojo.</p>
+      <div class="picometro"><div class="picometro-bar level-4"></div></div>
+      <span class="nivel-texto">Alto 💥</span>
+    </div>
+
+    <div class="salsa-card card-extrema"> <span class="emoji">🟠</span>
+  <h3>Tamarindo Habanero</h3>
+  <p>Agridulce con el fuego del habanero.</p>
+  <div class="picometro"><div class="picometro-bar level-5"></div></div>
+  <span class="nivel-texto">EXTREMO 💀</span>
+</div>
+
+<div class="salsa-card card-extrema"> <span class="emoji">💀</span>
+  <h3>Guayaba Habanero</h3>
+  <p>Nuestra salsa más potente. ¿Te atreves?</p>
+  <div class="picometro"><div class="picometro-bar level-5"></div></div>
+  <span class="nivel-texto">EXTREMO 💀🔥</span>
+</div>
+  </div>
+</section>
+<!-- COMBOS -->
+<section class="combos fade-in">
+  <h2>🔥 COMBOS</h2>
+
+  <div class="menu-grid">
+
+    <div class="card-container">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Alitas + Papas</h3>
+          <p>$115</p>
+          <span class="hint">VER FOTO 📸</span>
+        </div>
+        <div class="card-back combo-back" style="background-image: url('img/img3.jpg');">
+          <a class="order-btn" href="https://wa.me/525542337173?text=Quiero%20el%20combo%20Alitas%20+%20Papas%20🍗🍟" target="_blank">ORDENAR</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Boneless + Papas</h3>
+          <p>$120</p>
+          <span class="hint">VER FOTO 📸</span>
+        </div>
+        <div class="card-back combo-back" style="background-image: url('img/img2.jpg');"> <a class="order-btn" href="https://wa.me/525542337173?text=Quiero%20el%20combo%20Boneless%20+%20Papas%20🍖🍟" target="_blank">ORDENAR</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-container">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Alitas + Boneless</h3>
+          <p>$135</p>
+          <span class="hint">VER FOTO 📸</span>
+        </div>
+        <div class="card-back combo-back" style="background-image: url('img/img1.jpg');"> <a class="order-btn" href="https://wa.me/525542337173?text=Quiero%20el%20combo%20Alitas%20+%20Boneless%20🔥" target="_blank">ORDENAR</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- INFO -->
+<section id="info" class="info-details">
+  <h2>📍 INFORMACIÓN CLAVE</h2>
+  
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="icon">🕒</div>
+      <h3>Horario</h3>
+      <p>Viernes a Domingo</p>
+      <p><strong>6:00 pm – 11:00 pm</strong></p>
+    </div>
+
+    <div class="info-card">
+      <div class="icon">🚗</div>
+      <h3>Zona de Entrega</h3>
+      <p>Hacienda del Jardín y alrededores.</p>
+    </div>
+
+    <div class="info-card">
+      <div class="icon">💳</div>
+      <h3>Pagos</h3>
+      <p>Efectivo y</p>
+      <p>Transferencia SPEI</p>
+    </div>
+
+    <div class="info-card">
+      <div class="icon">📲</div>
+      <h3>Pedidos</h3>
+      <p>Únicamente por</p>
+      <p><strong>WhatsApp</strong></p>
+    </div>
+  </div>
+</section>
+<section id="ubicacion" class="info">
+  <h2>📍 Nuestra Ubicación</h2>
+  <div class="location-container">
+    <div class="map-frame">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3757.2647087094244!2d-99.13922022421394!3d19.65874283344604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f4d0fd2f44e7%3A0x8d5e5b2b5f962bb0!2sAv.%20Hacienda%20del%20Jard%C3%ADn%20236%2C%20Hacienda%20del%20Jard%C3%ADn%2C%2054980%20Santiago%20Teyahualco%2C%20M%C3%A9x.!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx" 
+        width="100%" 
+        height="450" 
+        style="border:0; border-radius: 15px;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <div class="location-details">
+      <h3>Carnicería Mauri</h3>
+      <p><strong>Dirección:</strong><br>
+      Av. Hacienda del Jardín 236, <br>
+      Hacienda del Jardín, 54980 <br>
+      Santiago Teyahualco, Méx.</p>
+      
+      <p>🔥 <em>¡Te esperamos para tumbar el hambre!</em></p>
+      
+      <a class="order-btn" 
+         href="https://www.google.com/maps/dir/?api=1&destination=19.6607842,-99.1370316" 
+         target="_blank">
+         🚗 CÓMO LLEGAR
+      </a>
+    </div>
+  </div>
+</section>
+<script>
+  // Script para animar la barra de salsas al hacer clic
+  const salsaCards = document.querySelectorAll('.salsa-card');
+
+  salsaCards.forEach(card => {
+    card.addEventListener('click', function() {
+      // Si quieres que solo una esté abierta a la vez, descomenta la siguiente línea:
+      // salsaCards.forEach(c => c.classList.remove('active'));
+      
+      this.classList.toggle('active');
+    });
+  });
+</script>
+<script>
+  let currentBgIndex = 0;
+  const bgSlides = document.querySelectorAll(".bg-slide");
+
+  function changeBackground() {
+    // Quita la clase active de la imagen actual
+    bgSlides[currentBgIndex].classList.remove("active");
+    
+    // Pasa a la siguiente
+    currentBgIndex = (currentBgIndex + 1) % bgSlides.length;
+    
+    // Agrega la clase active a la nueva imagen
+    bgSlides[currentBgIndex].classList.add("active");
+  }
+
+  // Cambia el fondo cada 4 segundos
+  setInterval(changeBackground, 4000);
+</script>
+<script>
+  // Script para scroll suave al hacer clic en los enlaces
+  document.querySelectorAll('.nav-links a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      
+      const targetClass = this.getAttribute('href');
+      const targetSection = document.querySelector(targetClass);
+      
+      if (targetSection) {
+        window.scrollTo({
+          top: targetSection.offsetTop - 70, // Ajuste para que la barra no tape el título
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+</script>
+<script>
+  window.addEventListener('load', () => {
+    const needle = document.querySelector('.needle');
+    const progress = document.querySelector('.gauge-progress');
+    
+    // 90 grados es el tope (derecha), -90 es el inicio (izquierda)
+    // Vamos a ponerlo en un nivel "Extremo" (aprox 70 grados)
+    setTimeout(() => {
+      needle.style.transform = 'rotate(70deg)';
+      
+      // Esto llena la barrita de color (ajuste manual del dashoffset)
+      progress.style.strokeDashoffset = '40'; 
+    }, 500);
+  });
+  <script>
+  // Script unificado para girar tarjetas de Menú, Combos y Salsas
+  // Seleccionamos tanto los contenedores de fichas como las tarjetas de salsas
+  const interactiveCards = document.querySelectorAll('.card-container, .salsa-card');
+
+  interactiveCards.forEach(card => {
+    card.addEventListener('click', function() {
+      this.classList.toggle('flipped');
+    });
+  });
+</script>
+</script>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+  // Seleccionamos todas las tarjetas que pueden girar
+const cards = document.querySelectorAll('.card-container');
+
+cards.forEach(card => {
+  card.addEventListener('click', function() {
+    // Alternamos la clase 'flipped' al hacer clic
+    this.classList.toggle('flipped');
+  });
+});
+</script>
+<script>
+  // Script para que las tarjetas giren al hacer clic
+  const allCards = document.querySelectorAll('.card-container, .salsa-card');
+
+  allCards.forEach(card => {
+    card.addEventListener('click', function(e) {
+      // Si lo que se tocó fue el botón de ordenar, no volteamos la tarjeta
+      if (e.target.classList.contains('order-btn') || e.target.classList.contains('btn-whatsapp')) {
+        return; 
+      }
+      
+      // De lo contrario, volteamos la tarjeta
+      this.classList.toggle('flipped');
+    });
+  });
+</script>
+</body>
+</html><!-- GALERÍA -->
+<section id="galeria" class="gallery-section">
+  <div class="gallery-header">
+    <h2>GALERIA</h2>
+    <p>El sabor entra por los ojos. ¡Mira lo que estamos preparando!</p>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://marelywings.mx/wp-content/uploads/2022/03/Alitas.jpg">
+      <div class="gallery-overlay">
+        <span>Alitas🔥</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://i0.wp.com/foodandwineespanol.com/wp-content/uploads/2021/02/salsas-alitas-superbowl.webp?fit=2560%2C1440&ssl=1" alt="Boneless">
+      <div class="gallery-overlay">
+        <span>Salsas Especiales</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://bambuleburger.com/wp-content/uploads/2021/06/PAPAS-GAJO-2.2.jpg" alt="Papas Gajo">
+      <div class="gallery-overlay">
+        <span>Papas Gajo Sazonadas 🍟</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+  <img src="img/img3.jpg" alt="Combos de Fuego">
+  <div class="gallery-overlay">
+    <span>Combos de Fuego 🍖</span>
+  </div>
+</div>
+
+    <div class="gallery-item">
+      <img src="img/img1.jpg">
+      <div class="gallery-overlay">
+        <span>El Picante Perfecto 🌶️</span>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="img/img2.jpg" alt="Cocinando">
+      <div class="gallery-overlay">
+        <span>Recién Hecho 🍳</span>
+      </div>
+    </div>
+  </div>
+  <footer>
+  <p>© 2026 Tumbalitas</p>
+</footer>
+</section>
+
